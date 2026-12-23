@@ -1,53 +1,41 @@
 # Metaedge Ventures
 
-> Building Coherence in the Exponential Age
+> Business-led AI transformation and AI automation advisory for CEOs, CFOs, COOs, and private equity firms and their portfolio companies.
 
 ## About
 
-Metaedge Ventures helps founders, operators and capital align with the new economic reality of scalable intelligence, programmable incentives, and exponential systems.
+Metaedge Ventures is an AI transformation and AI automation advisory firm. We help executive leadership teams and private equity operating partners identify where AI and AI workflow automation can strengthen finance, operations, and revenue, build a disciplined business case, and move the right priorities into execution with clear ownership and measures.
 
-We are entering a new economic regime where:
-- Intelligence is no longer scarce
-- Computation compounds
-- Capital migrates toward automation
-- Incentive systems fragment
+Metaedge Ventures is an advisory practice, not an investment firm or fund. We scope the business case and oversee delivery while specialist partners and our clients' internal teams handle engineering and implementation—keeping data, systems, controls, and human review in the client's hands.
 
-## What We Do
+## Core Offerings
 
-### 1. Intelligence Infrastructure
-We help businesses transition from labor-scaling models to intelligence-scaling models:
-- AI-native product architecture
-- Agent-based automation systems
-- Scalable compute-first business models
-- Strategy for operating in an AI-abundant environment
+### AI Opportunity & Value Diagnostic
+A focused upfront assessment that maps operational bottlenecks, tests unit economics, and produces a ranked opportunity map, an initial business case, a phased roadmap with decision gates, and explicit "done when" acceptance criteria—including what not to pursue.
 
-### 2. Incentive & Token Architecture
-We design coherent incentive structures that align users, capital, networks, protocol growth, and long-term value accrual. Tokens, properly structured, are coordination engines.
+### AI Automation Consulting & Services
+Practical workflow automation advisory across finance, operations, revenue, and portfolio-wide standardization. We define scope, governance, and measurable outcomes, then oversee delivery alongside internal teams and specialist build partners.
 
-### 3. Capital Alignment & Strategic Positioning
-We help founders and investors position for capital migration, structure businesses for exponential scaling, align product architecture with macro shifts, and navigate AI-driven market transformation.
-
-## Philosophy
-
-Systems that increase intelligence efficiency and maintain coherence survive. Those that fragment, decay.
-
-We focus on:
-- Compression over complexity
-- Alignment over noise
-- Architecture over tactics
-- Long-term coherence over short-term arbitrage
-
-We are not consultants. We are system architects.
+### Private Equity & Portfolio Company Advisory
+Operating-level AI strategy and execution oversight for private equity teams and portfolio company executives looking for durable margin, throughput, and reporting improvements across portfolio companies.
 
 ## Who We Work With
 
-- AI-native founders
-- Web3 protocol builders
-- Tokenised network businesses
-- Investors allocating into compute-driven sectors
-- Operators restructuring for automation
+- CEOs and founders deciding which AI initiatives are worth funding
+- CFOs and finance leaders focused on ROI, unit economics, and close/reporting efficiency
+- COOs and operations leaders removing repetitive manual work across core workflows
+- Private equity operating partners and portfolio company leadership teams
+
+## Key Pages
+
+- [Homepage](https://metaedgeventures.com/): AI transformation and AI automation advisory overview
+- [AI Automation Consulting & Services](https://metaedgeventures.com/ai-automation-consulting/): Dedicated overview of workflow automation consulting, focus areas, delivery governance, and FAQs
+- [Insights & Articles](https://metaedgeventures.com/blog/): Executive guides on AI automation and operational execution
+- [AI Automation: Where the Efficiency Gains Actually Come From](https://metaedgeventures.com/blog/ai-automation-efficiency-gains/): Practical analysis of where AI workflow automation delivers measurable gains
+- [Agent Swarms: Beyond the ChatGPT Prompt](https://metaedgeventures.com/blog/agent-swarms-beyond-the-chatgpt-prompt/): How multi-agent systems change business workflows
 
 ## Contact
 
-Website: https://metaedgeventures.com
-Email: chris@metaedgeventures.com
+- Website: https://metaedgeventures.com
+- Email: chris@metaedgeventures.com
+- Sitemap: https://metaedgeventures.com/sitemap.xml
